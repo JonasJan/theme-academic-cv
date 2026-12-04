@@ -106,7 +106,7 @@ sections:
       title: 'Service'
       subtitle: ''
       text: |-
-        <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+        <div style="display: flex; gap: 4rem; flex-wrap: wrap; width: min(1100px, 90vw); max-width: none; position: relative; left: 50%; transform: translateX(-50%);">
         <div style="flex: 1 1 250px;">
 
         #### Program Committees
