@@ -110,23 +110,39 @@ sections:
         <div style="flex: 1 1 250px;">
 
         #### Program Committees
-        - Crypto 2027
+        - 2027 Crypto
 
         </div>
         <div style="flex: 1 1 250px;">
 
         #### Reviewing
-        - ACNS 2025
-        - Crypto 2023
-        - DCC 2026, 2027
-        - Eurocrypt 2024, 2025, 2026
-        - PKC 2025
-        - PQ Crypto 2027
-        - S&P 2026
-        - TCC 2023
+        - 2027: DCC, PQ Crypto
+        - 2026: DCC, Eurocrypt, S&P
+        - 2025: ACNS, Eurocrypt, PKC
+        - 2024: Eurocrypt
+        - 2023: Crypto, TCC
 
         </div>
         </div>
+    design:
+      columns: '1'
+  - block: markdown
+    id: miscellaneous
+    content:
+      title: 'Miscellaneous'
+      subtitle: ''
+      text: |-
+        My My Erdős–Bacon number is 5 with the following paths:
+
+        #### Erdős
+        - Me → Eike Kiltz → Mario Szegedy → Paul Erdős
+        - Me → Krzysztof Pietrzak → Mario Szegedy → Paul Erdős
+
+        #### Bacon
+        - Me → Jennifer Lawrence → Kevin Bacon
+        - Me → Jesse Plemons → Kevin Bacon
+        - Me → Woody Harrelson → Kevin Bacon
+        - Me → Lili Taylor → Kevin Bacon
     design:
       columns: '1'
   - block: markdown
