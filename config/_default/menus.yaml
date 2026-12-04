@@ -24,6 +24,9 @@ main:
   #   weight: 30
   - name: Service
     url: /#service
+    weight: 30
+  - name: Miscellaneous
+    url: /#miscellaneous
     weight: 40
   - name: Contact
     url: /#contact
