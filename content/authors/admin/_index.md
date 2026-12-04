@@ -72,3 +72,16 @@ I am a postdoctoral researcher at the University of Waterloo under the supervisi
 Previously, I received my PhD from Ruhr University Bochum being supervised by [Eike Kiltz](https://informatik.rub.de/kiltz/) and [Peter Schwabe](https://cryptojedi.org/peter/index.shtml).
 In the fall of 2024, I visited the University of Washington to work with [Stefano Tessaro](https://homes.cs.washington.edu/~tessaro/).
 
+My Erdős–Bacon number is 5 with paths:
+
+Me → Eike Kiltz → Mario Szegedy → Paul Erdős
+OR
+Me → Krzysztof Pietrzak → Mario Szegedy → Paul Erdős
+
+Me → Jennifer Lawrence → Kevin Bacon
+OR
+Me → Jesse Plemons → Kevin Bacon
+OR
+Me → Woody Harrelson → Kevin Bacon
+OR
+Me → Lili Taylor → Kevin Bacon
