@@ -110,20 +110,17 @@ sections:
         <div>
 
         #### Program Committees
-        - Crypto 2027
+        - 2027: Crypto
 
         </div>
         <div>
 
         #### Reviewing
-        - ACNS 2025
-        - Crypto 2023
-        - DCC 2026, 2027
-        - Eurocrypt 2024, 2025, 2026
-        - PKC 2025
-        - PQ Crypto 2027
-        - S&P 2026
-        - TCC 2023
+        - 2027: DCC, PQ Crypto
+        - 2026: DCC, Eurocrypt, S&P
+        - 2025: ACNS, Eurocrypt, PKC
+        - 2024: Eurocrypt
+        - 2023: Crypto, TCC
 
         </div>
         </div>
