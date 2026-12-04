@@ -106,8 +106,14 @@ sections:
       title: 'Service'
       subtitle: ''
       text: |-
+        <div style="display: flex; gap: 2rem; flex-wrap: wrap;">
+        <div style="flex: 1 1 250px;">
+
         #### Program Committees
         - Crypto 2027
+
+        </div>
+        <div style="flex: 1 1 250px;">
 
         #### Reviewing
         - ACNS 2025
@@ -118,8 +124,11 @@ sections:
         - PQ Crypto 2027
         - S&P 2026
         - TCC 2023
+
+        </div>
+        </div>
     design:
-      columns: '2'
+      columns: '1'
   - block: markdown
     id: contact
     content:
