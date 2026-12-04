@@ -106,21 +106,24 @@ sections:
       title: 'Service'
       subtitle: ''
       text: |-
-        <div style="display: flex; gap: 4rem; flex-wrap: wrap; width: min(1100px, 90vw); max-width: none; position: relative; left: 50%; transform: translateX(-50%);">
-        <div style="flex: 1 1 250px;">
+        <div style="display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; width: 90vw; position: relative; left: 50%; transform: translateX(-50%);">
+        <div>
 
         #### Program Committees
-        - 2027 Crypto
+        - Crypto 2027
 
         </div>
-        <div style="flex: 1 1 250px;">
+        <div>
 
         #### Reviewing
-        - 2027: DCC, PQ Crypto
-        - 2026: DCC, Eurocrypt, S&P
-        - 2025: ACNS, Eurocrypt, PKC
-        - 2024: Eurocrypt
-        - 2023: Crypto, TCC
+        - ACNS 2025
+        - Crypto 2023
+        - DCC 2026, 2027
+        - Eurocrypt 2024, 2025, 2026
+        - PKC 2025
+        - PQ Crypto 2027
+        - S&P 2026
+        - TCC 2023
 
         </div>
         </div>
